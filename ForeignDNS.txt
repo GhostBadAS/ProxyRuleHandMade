@@ -1,5 +1,4 @@
 dns.google
-1dot1dot1dot1.cloudflare-dns.com
 dot.sb
 dns.umbrella.com
 dns.quad9.net
@@ -7,7 +6,7 @@ dns.google
 cloudflare-dns.com
 doh.dns.sb
 doh.opendns.com
-dns.quad9.net
+quad9.net
 hk-hkg.doh.sb
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
